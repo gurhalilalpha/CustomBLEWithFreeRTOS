@@ -1,0 +1,38 @@
+# Build output directories
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# Object files and dependency files
+*.o
+*.d
+*.su
+objects.list
+objects.mk
+sources.mk
+makefile
+
+# STM32CubeIDE project files (IDE-specific, not needed for building)
+.cproject
+.project
+.settings/
+.launches/
+
+# STM32CubeMX — do not regenerate (see README warning)
+# .ioc is kept for reference only
+# Uncomment the line below if you want to exclude it entirely:
+# *.ioc
+
+# Launch configurations (machine-specific paths)
+*.launch
+
+# macOS metadata
+.DS_Store
+
+# Windows metadata
+Thumbs.db
+desktop.ini
